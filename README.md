@@ -29,5 +29,5 @@ I believe that great engineering needs great leadership. At college, I am active
 Let's Connect!
 I am always open to discussing VLSI trends, internship opportunities, or hardware security research.
 
-LinkedIn:linkedin.com/in/anand-kumar2006 
+LinkedIn:www.linkedin.com/in/anandkumarbuchamgari
 Email:anandkumar00647@gmail.com  
